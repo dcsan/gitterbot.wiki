@@ -10,7 +10,9 @@
 
 A properly formed git commit subject line should always be able to complete the following sentence:
 
-> If applied, this commit will *your subject line here*
+> If applied, this commit will *`<<your subject line here>>`*
+
+## 
 
 **For example:**
 
